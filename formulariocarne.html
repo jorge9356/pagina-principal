@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario de Tipos de Carne</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background-color: #f9f9f9;
+    }
+    h2 {
+      color: #444;
+    }
+    form {
+      background-color: #fff;
+      padding: 20px;
+      border: 1px solid #ccc;
+      width: 400px;
+      border-radius: 8px;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      box-sizing: border-box;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 15px;
+      background-color: #28a745;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #218838;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Formulario: Selección de Tipos de Carne</h2>
+
+  <!-- Reemplaza la URL con la que Formspree te proporciona -->
+  <form action="https://formspree.io/f/xqadarbd" method="POST">
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="Nombre" required>
+
+    <label for="tipo-carne">Tipo de carne preferida:</label>
+    <select id="tipo-carne" name="Tipo de carne" required>
+      <option value="">-- Selecciona una opción --</option>
+      <option value="res">Carne de res</option>
+      <option value="cerdo">Carne de cerdo</option>
+      <option value="pollo">Pollo</option>
+      <option value="cordero">Cordero</option>
+      <option value="pescado">Pescado</option>
+      <option value="otra">Otra</option>
+    </select>
+
+    <label for="cantidad">Cantidad (en kilogramos):</label>
+    <input type="number" id="cantidad" name="Cantidad" step="0.1" min="0.1" required>
+
+    <label for="comentarios">Comentarios adicionales:</label>
+    <textarea id="comentarios" name="Comentarios" rows="4" placeholder="Por ejemplo, tipo de corte, preparación, etc."></textarea>
+
+    <!-- Anti-spam honeypot -->
+    <input type="text" name="_honey" style="display:none">
+
+    <!-- Redirige a una página de gracias después de enviar -->
+    <input type="hidden" name="_redirect" value="https://tu-sitio.com/gracias.html">
+
+    <button type="submit">Enviar</button>
+  </form>
+
+</body>
+</html>
