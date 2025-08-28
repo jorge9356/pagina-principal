@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cortes de Carne - Gastronomía</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #ffffff;
+      color: #333333;
+      margin: 20px auto;
+      max-width: 700px;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    h1 {
+      color: #7a3e00;
+      text-align: center;
+    }
+    h2 {
+      color: #5a2d00;
+      margin-top: 25px;
+    }
+    p {
+      font-size: 16px;
+    }
+    ul {
+      list-style-type: none;
+      padding-left: 0;
+    }
+    li {
+      margin-bottom: 25px;
+    }
+    img {
+      display: block;
+      margin: 10px auto 15px;
+      max-width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 0 8px rgba(122, 62, 0, 0.2);
+      transition: max-width 0.3s ease;
+    }
+    /* Menú desplegable */
+    nav {
+      margin-bottom: 30px;
+      text-align: center;
+    }
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+    .dropbtn {
+      background-color: #7a3e00;
+      color: white;
+      padding: 12px 25px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #fff;
+      min-width: 180px;
+      box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+      border-radius: 6px;
+      z-index: 1;
+      text-align: left;
+    }
+    .dropdown-content a {
+      color: #333333;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+      font-weight: normal;
+      border-bottom: 1px solid #ddd;
+    }
+    .dropdown-content a:last-child {
+      border-bottom: none;
+    }
+    .dropdown-content a:hover {
+      background-color: #f2f2f2;
+    }
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+    .dropdown:hover .dropbtn {
+      background-color: #5a2d00;
+    }
+    label {
+      font-weight: bold;
+      margin-top: 20px;
+      display: block;
+      text-align: center;
+    }
+    input[type=range] {
+      width: 100%;
+      margin-top: 5px;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="dropdown">
+      <button class="dropbtn">Menú Gastronomía ▼</button>
+      <div class="dropdown-content">
+        <a href="MiPagina.html">Inicio</a>
+        <a href="corte.html">Cortes de Carne</a>
+        <a href="mariscos.html">Mariscos</a>
+        <a href="sopas.html">Sopas</a>
+        <a href="ensaladas.html">Ensaladas</a>
+      </div>
+    </div>
+  </nav>
+
+  <h1>Cortes de Carne</h1>
+
+  <img src=tiposcorte.jpg alt="Cortes de carne" />
+
+  <p>Los cortes de carne son fundamentales para preparar platillos deliciosos y aprovechar las diferentes texturas y sabores que cada uno ofrece.</p>
+
+  <h2>Cortes populares</h2>
+  <ul>
+    <li>
+      <strong>Rib Eye:</strong> Corte jugoso y marmoleado ideal para asar a la parrilla.<br/>
+      Se caracteriza por su sabor intenso debido a la grasa infiltrada en la carne que la mantiene tierna y jugosa durante la cocción. Perfecto para quienes disfrutan de carnes con textura suave y sabor profundo.
+      <img src=ribeye.jpg alt="Rib Eye" class="corte-img" />
+    </li>
+    
+    <li>
+      <strong>Sirloin:</strong> Corte magro, tierno, perfecto para filetes.<br/>
+      Este corte es menos graso que el Rib Eye, ideal para personas que prefieren carnes más ligeras pero igualmente sabrosas. Es versátil y se adapta bien a varias técnicas como el asado o la parrilla.
+      <img src=sirloin.jpg alt="Sirloin" class="corte-img" />
+    </li>
+    
+    <li>
+      <strong>Costillas:</strong> Carnosas y sabrosas, excelentes para asados lentos.<br/>
+      Las costillas requieren cocción lenta para que la carne quede tierna y se desprenda del hueso fácilmente. Su sabor intenso las hace favoritas para parrilladas y platillos tradicionales.
+      <img src=costilla.jpg auto=format&fit=crop&w=700&q=80" alt="Costillas" class="corte-img" />
+    </li>
+    
+    <li>
+      <strong>Filete:</strong> Corte muy tierno, ideal para preparaciones rápidas.<br/>
+      También conocido como solomillo, es uno de los cortes más suaves y finos. Perfecto para filetes a la plancha o preparaciones gourmet que requieren cocción rápida para preservar su jugosidad.
+      <img src=filete.jpg alt="Filete" class="corte-img" />
+    </li>
+  </ul>
+
+  <label for="imgSize">Ajusta el tamaño de las imágenes:</label>
+  <input type="range" id="imgSize" min="200" max="700" value="700" />
+
+  <h2>Consejos para cocinar</h2>
+  <p>Para disfrutar de un buen corte, es importante respetar los tiempos de cocción y la temperatura, además de utilizar condimentos que realcen su sabor.</p>
+
+  <script>
+    const slider = document.getElementById('imgSize');
+    const images = document.querySelectorAll('.corte-img');
+
+    slider.addEventListener('input', () => {
+      const size = slider.value + 'px';
+      images.forEach(img => {
+        img.style.maxWidth = size;
+      });
+    });
+  </script>
+</body>
+</html>
+

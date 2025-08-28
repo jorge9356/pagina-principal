@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mi Página de Gastronomía</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #ffffff;
+      color: #333333;
+      margin: 20px auto;
+      max-width: 700px;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    h1 {
+      color: #b34700;
+      text-align: center;
+    }
+    h2 {
+      color: #804000;
+      margin-top: 30px;
+    }
+    ul {
+      list-style-type: square;
+      margin-left: 20px;
+    }
+    p {
+      font-size: 16px;
+    }
+    img {
+      display: block;
+      margin: 20px auto;
+      max-width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 0 8px rgba(179, 71, 0, 0.2);
+    }
+    /* Menú desplegable */
+    nav {
+      margin-bottom: 30px;
+      text-align: center;
+    }
+    .dropdown {
+      position: relative;
+      display: inline-block;
+    }
+    .dropbtn {
+      background-color: #b34700;
+      color: white;
+      padding: 12px 25px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      background-color: #fff;
+      min-width: 180px;
+      box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+      border-radius: 6px;
+      z-index: 1;
+      text-align: left;
+    }
+    .dropdown-content a {
+      color: #333333;
+      padding: 12px 16px;
+      text-decoration: none;
+      display: block;
+      font-weight: normal;
+      border-bottom: 1px solid #ddd;
+    }
+    .dropdown-content a:last-child {
+      border-bottom: none;
+    }
+    .dropdown-content a:hover {
+      background-color: #f2f2f2;
+    }
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+    .dropdown:hover .dropbtn {
+      background-color: #803000;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="dropdown">
+      <button class="dropbtn">Menú Gastronomía ▼</button>
+      <div class="dropdown-content">
+        <a href="MiPagina.html">Inicio</a>
+        <a href="corte.html">Cortes de Carne</a>
+        <a href="mariscos.html">Mariscos</a>
+        <a href="sopas.html">Sopas</a>
+        <a href="ensaladas.html">Ensaladas</a>
+      </div>
+    </div>
+  </nav>
+
+  <h1>¡Bienvenidos a mi mundo gastronómico!</h1>
+
+  <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=80" alt="Platillo gastronómico" />
+
+  <p>Soy estudiante de Licenciatura en Gastronomía y me apasiona la cocina creativa y tradicional.</p>
+
+  <h2>¿Qué me gusta?</h2>
+  <ul>
+    <li>Explorar sabores y técnicas culinarias.</li>
+    <li>Preparar platillos típicos de mi región.</li>
+    <li>Aprender sobre nutrición y alimentación saludable.</li>
+  </ul>
+
+  <h2>Importancia de la gastronomía</h2>
+  <p>La gastronomía es mucho más que cocinar; es una expresión cultural que refleja la historia, tradiciones y creatividad de un pueblo. A través de los ingredientes y técnicas, se preservan las raíces y se fomenta la innovación.</p>
+
+  <h2>Tendencias actuales</h2>
+  <ul>
+    <li>Cocina sostenible: uso responsable de ingredientes para cuidar el medio ambiente.</li>
+    <li>Alimentos orgánicos y locales para promover la salud y la economía regional.</li>
+    <li>Fusión gastronómica: combinación de técnicas y sabores de diferentes culturas.</li>
+  </ul>
+
+  <h2>Platillo favorito</h2>
+  <p>Me encanta preparar <strong>mole poblano</strong>, una salsa tradicional mexicana llena de historia y sabor.</p>
+
+</body>
+</html>
